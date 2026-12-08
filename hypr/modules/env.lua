@@ -1,9 +1,7 @@
-local vars = require("variables")
-
 -- Themes
 hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
-hl.env("XCURSOR_THEME", vars.cursorTheme)
-hl.env("XCURSOR_SIZE", vars.cursorSize)
+hl.env("XCURSOR_THEME", Vars.cursorTheme)
+hl.env("XCURSOR_SIZE", Vars.cursorSize)
 
 -- Toolkit Backends
 hl.env("GDK_BACKEND", "wayland,x11,")
