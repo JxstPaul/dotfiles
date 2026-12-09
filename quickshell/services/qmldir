@@ -1,0 +1,5 @@
+singleton TimeDate 1.0 TimeDate.qml
+singleton Audio 1.0 Audio.qml
+singleton Workspaces 1.0 Workspaces.qml
+
+singleton Hypr 1.0 window_managers/Hypr.qml
