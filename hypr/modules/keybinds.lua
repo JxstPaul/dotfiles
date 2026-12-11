@@ -20,8 +20,7 @@ fn.bind(Vars.keyToggleFloating, hl.dsp.window.float())
 fn.bind(Vars.keyShellPrompt, hl.dsp.exec_cmd("qs ipc call pill toggleCommand"), { release = true })
 fn.bind(Vars.keyAppLauncher, hl.dsp.exec_cmd("qs ipc call pill toggleLauncher"))
 
-fn.bind(Vars.keyTerminal, hl.dsp.exec_cmd(Vars.appTerminal))
-fn.bind(Vars.keyFiles, hl.dsp.exec_cmd(Vars.appFiles))
+fn.bind("SUPER + Return", hl.dsp.exec_cmd("kitty"))
 
 fn.bind(Vars.keyColorPicker, hl.dsp.exec_cmd("hyprpicker -a"))
 fn.bind(Vars.keyScreenshot, hl.dsp.exec_cmd("grim ~/Pictures/Screenshots/$(date +'%Y-%m-%d_%H-%M-%S').png"))

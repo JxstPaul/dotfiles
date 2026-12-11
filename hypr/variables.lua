@@ -32,10 +32,6 @@ return {
     followWindow = false,
     enableAnimations = true,
 
-    -- Apps
-    appTerminal = "kitty",
-    appFiles = "",
-
     ---- KEYBINDS ----
 
     -- Workspace actions
@@ -64,21 +60,9 @@ return {
     keyShellPrompt = "SUPER + SUPER_L",
     keyAppLauncher = "SUPER + SPACE",
 
-    keyTerminal = "SUPER + RETURN",
-    keyFiles = "SUPER + E",
-
     keyTODOi = "SUPER + SHIFT + 1",
     keyColorPicker = "SUPER + SHIFT + 2",
     keyScreenshot = "SUPER + SHIFT + 3",
     keyScreenshotRegion = "SUPER + SHIFT + 4",
     keyTODOii = "SUPER + SHIFT + 5",
 }
-
--- COLORS --
-
--- text #c0caf5
--- subtext-1 #a9b1d6
--- subtext-0 #9aa5ce
--- overlay-1 #565f89
--- overlay-0 #414868
--- base #1a1b26
