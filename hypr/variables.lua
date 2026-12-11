@@ -6,7 +6,7 @@ return {
     -- Blur
     blurEnabled = true,
     blurSize = 2,
-    blurPasses = 1,
+    blurPasses = 2,
     blurXray = false,
 
     -- Shadow
@@ -20,7 +20,7 @@ return {
     windowGapsOut = 8,
 
     -- Window styling
-    windowRounding = 5,
+    windowRounding = 20,
     windowBorderSize = 1,
     activeWindowBorderColor = "#c0caf5",
     inactiveWindowBorderColor = "#1a1b26",

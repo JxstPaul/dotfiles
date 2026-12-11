@@ -4,11 +4,14 @@ import Quickshell
 import "./window_managers"
 
 Singleton {
-    function getFocusedWorkspace() {
-
+    function getWM() {
+        return Hypr; // Temporarely just returns Hyprland
     }
 
-    function focusWorkspace(target: int) {
-        Hypr.focusWorkspace(target);
+    function getFocusedWorkspace() {
+    }
+
+    function focusWorkspace(target) {
+        getWM.focusWorkspace(target);
     }
 }

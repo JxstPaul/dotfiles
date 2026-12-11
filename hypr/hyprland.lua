@@ -15,6 +15,11 @@ hl.monitor({
     transform = 1
 })
 
+hl.on("hyprland.start", function ()
+    hl.exec_cmd("yin")
+    hl.exec_cmd("qs")
+end)
+
 -- Config modules
 require("modules.animations")
 require("modules.decoration")
